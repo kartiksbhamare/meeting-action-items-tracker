@@ -79,9 +79,4 @@ NODE_ENV=production SERVE_CLIENT=true node src/index.js
 
 See [DEPLOY.md](DEPLOY.md) for Railway, Render, and Vercel instructions.
 
-## What's Not Done
 
-- [ ] User authentication
-- [ ] Export to CSV/PDF
-- [ ] PostgreSQL for production scaling
-- [ ] Unit/integration tests
