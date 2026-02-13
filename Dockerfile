@@ -12,7 +12,8 @@ WORKDIR /app
 COPY server/package*.json ./
 RUN npm ci --omit=dev
 COPY server/ ./
-COPY --from=client /app/client/dist ./client/dist
+# Place built client at /client/dist so server/src can find ../../client/dist
+COPY --from=client /app/client/dist /client/dist
 
 ENV NODE_ENV=production
 ENV SERVE_CLIENT=true
